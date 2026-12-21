@@ -1,0 +1,16 @@
+set,forecast,mean_spatial_corr_per_window,windows
+(a) Tamil Nadu (map out-of-fold),LU x season,0.4556949066796598,130
+(a) Tamil Nadu (map out-of-fold),location map x season,0.4140211760029144,130
+(a) Tamil Nadu (map out-of-fold),pixel climatology,0.6145052743674602,130
+(b) unseen Karnataka+Kerala+Andhra,LU x season,0.3034964024487848,130
+(b) unseen Karnataka+Kerala+Andhra,location map x season,0.29461417359835307,130
+(b) unseen Karnataka+Kerala+Andhra,pixel climatology,0.48512551302771945,130
+(b) unseen Karnataka,LU x season,0.3516377322048939,130
+(b) unseen Karnataka,location map x season,0.30253080665622945,130
+(b) unseen Karnataka,pixel climatology,0.503945501659668,130
+(b) unseen Kerala,LU x season,0.2533493084939922,129
+(b) unseen Kerala,location map x season,0.1747005902631689,129
+(b) unseen Kerala,pixel climatology,0.37421486567894185,129
+(b) unseen Andhra Pradesh,LU x season,0.0864945363445679,124
+(b) unseen Andhra Pradesh,location map x season,0.14319287500394212,124
+(b) unseen Andhra Pradesh,pixel climatology,0.1870219029798804,124

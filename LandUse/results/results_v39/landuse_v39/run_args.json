@@ -1,0 +1,29 @@
+{
+ "args": {
+  "s5p_dir": "/kaggle/input/datasets/adarshpradeep17/tamil-nadu-sentinel2-sentinel5p-airquality/s5p_composites",
+  "features": "/kaggle/input/datasets/antonioroger2/airq-cv-s2-tile-cache-v12/cell_features.parquet",
+  "land_cells": "/kaggle/input/datasets/antonioroger2/airq-cv-s2-tile-cache-v12/land_cells.npy",
+  "out": "/kaggle/working/landuse_v39",
+  "cache_dir": "/kaggle/input",
+  "min_obs": 15,
+  "block": 8,
+  "reps": 500,
+  "io_workers": 4,
+  "step": 8,
+  "plants": "",
+  "plant_km": 30.0,
+  "lc_conflict": "/kaggle/working/lc_conflict_cells.npy",
+  "exclude_growth": true,
+  "scales": [
+   1,
+   3,
+   5
+  ]
+ },
+ "beta_final": 0.36099957806309296,
+ "beta_final_CI": [
+  -0.0763948915543898,
+  0.6606289150649501
+ ],
+ "minutes": 12.249366235733032
+}

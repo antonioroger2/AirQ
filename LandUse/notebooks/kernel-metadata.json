@@ -1,0 +1,19 @@
+{
+ "id": "antonioroger2/dcnet-dual-clock-training",
+ "title": "DCNet Dual Clock Training",
+ "code_file": "airq_landuse_v36.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "adarshpradeep17/tamil-nadu-sentinel2-sentinel5p-airquality",
+  "antonioroger2/airq-cv-s2-tile-cache-v12"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

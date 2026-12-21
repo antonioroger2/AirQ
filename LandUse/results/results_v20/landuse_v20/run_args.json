@@ -1,0 +1,69 @@
+{
+ "args": {
+  "s5p_dir": "/kaggle/input/tamil-nadu-sentinel2-sentinel5p-airquality/s5p_composites",
+  "features": "/kaggle/input/airq-cv-s2-tile-cache-v12/cell_features.parquet",
+  "land_cells": "/kaggle/input/airq-cv-s2-tile-cache-v12/land_cells.npy",
+  "out": "/kaggle/working/landuse_v20",
+  "early": 2019,
+  "late": 2023,
+  "horizon": 2030,
+  "max_cloud": 20,
+  "max_cloud_monsoon": 40,
+  "collection": "sentinel-2-c1-l2a",
+  "per_tile": 3,
+  "workers": 3,
+  "min_tiles": 40,
+  "cache_dir": "/kaggle/input",
+  "min_obs": 15,
+  "block": 8,
+  "epochs": 500,
+  "n_ens": 3,
+  "n_members": 5,
+  "n_cells": 300,
+  "grow_thr": 0.01
+ },
+ "s2_checks": [
+  {
+   "season": "2019-01-01/2019-04-30",
+   "scenes": 143,
+   "tiles": 48,
+   "tiles_read": 48,
+   "flags": {
+    "baseline=05.00 offset_applied=None red_offset=-0.1": 143
+   }
+  },
+  {
+   "season": "2019-06-01/2019-09-30",
+   "scenes": 119,
+   "tiles": 48,
+   "tiles_read": 48,
+   "flags": {
+    "baseline=05.00 offset_applied=None red_offset=-0.1": 119
+   }
+  },
+  {
+   "season": "2023-01-01/2023-04-30",
+   "scenes": 139,
+   "tiles": 47,
+   "tiles_read": 47,
+   "flags": {
+    "baseline=05.09 offset_applied=None red_offset=-0.1": 139
+   }
+  },
+  {
+   "season": "2023-06-01/2023-09-30",
+   "scenes": 140,
+   "tiles": 48,
+   "tiles_read": 48,
+   "flags": {
+    "baseline=05.09 offset_applied=None red_offset=-0.1": 140
+   }
+  }
+ ],
+ "split_half_r": 0.3163206825679314,
+ "change_reliability": 0.4806134048594302,
+ "max_achievable_r": 0.6932628685134018,
+ "growth_threshold_quantile95_pp": 0.16497342063410658,
+ "projection_factor": 1.75,
+ "minutes": 291.08993248939515
+}

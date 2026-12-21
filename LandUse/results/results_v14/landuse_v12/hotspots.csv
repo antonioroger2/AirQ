@@ -1,0 +1,19 @@
+gas,source,pct_y,pct_geo_knn,pct_geo_dem,pct_lgbm_s2,pct_lgbm_s2_geo_dem
+NO2,Ennore/North Chennai TPS,0.997,0.957,0.667,0.818,0.862
+NO2,Manali refineries,1.0,0.964,0.744,0.954,0.959
+NO2,Mettur TPS,1.0,0.959,0.921,0.943,0.95
+NO2,Thoothukudi TPS,0.991,0.559,0.265,0.379,0.349
+NO2,SIPCOT Sriperumbudur,0.986,0.992,0.97,0.986,0.989
+NO2,SIPCOT Hosur,0.93,0.587,0.499,0.929,0.918
+CO,Ennore/North Chennai TPS,0.996,0.991,0.991,0.983,0.983
+CO,Manali refineries,0.996,0.986,0.986,0.991,0.993
+CO,Mettur TPS,0.81,0.832,0.759,0.816,0.847
+CO,Thoothukudi TPS,0.62,0.402,0.635,0.696,0.66
+CO,SIPCOT Sriperumbudur,0.966,0.989,0.95,0.971,0.973
+CO,SIPCOT Hosur,0.119,0.111,0.081,0.303,0.127
+SO2,Ennore/North Chennai TPS,0.999,0.976,0.928,0.985,0.979
+SO2,Manali refineries,0.996,0.954,0.909,0.974,0.978
+SO2,Mettur TPS,0.997,0.866,0.802,0.793,0.821
+SO2,Thoothukudi TPS,0.963,0.358,0.364,0.365,0.289
+SO2,SIPCOT Sriperumbudur,0.954,0.958,0.924,0.969,0.949
+SO2,SIPCOT Hosur,0.361,0.477,0.286,0.621,0.675

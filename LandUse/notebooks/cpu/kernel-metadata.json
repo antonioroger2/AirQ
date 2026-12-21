@@ -1,0 +1,19 @@
+{
+ "id": "antonioroger2/airq-landuse-cpu",
+ "title": "AirQ Landuse CPU",
+ "code_file": "airq_landuse_v39.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "adarshpradeep17/tamil-nadu-sentinel2-sentinel5p-airquality",
+  "antonioroger2/airq-cv-s2-tile-cache-v12",
+  "antonioroger2/airq-cv-model-weights"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

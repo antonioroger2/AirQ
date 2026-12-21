@@ -1,0 +1,25 @@
+gas,model,where,R2
+NO2,s2_all,Tamil Nadu (training cells),0.9968385847566028
+NO2,s2_local_le38km,Tamil Nadu (training cells),0.9945150425729072
+NO2,s2_all,block CV 22 km: train folds,0.9977702535905841
+NO2,s2_all,block CV 22 km: held-out,0.8099728885093643
+NO2,s2_all,block CV 44 km: train folds,0.9969175609847145
+NO2,s2_all,block CV 44 km: held-out,0.773090573754248
+NO2,s2_all,block CV 88 km: train folds,0.9965097952612746
+NO2,s2_all,block CV 88 km: held-out,0.7223346916454694
+CO,s2_all,Tamil Nadu (training cells),0.9984002530077666
+CO,s2_local_le38km,Tamil Nadu (training cells),0.9974879791810046
+CO,s2_all,block CV 22 km: train folds,0.9981379790787605
+CO,s2_all,block CV 22 km: held-out,0.8088486380331996
+CO,s2_all,block CV 44 km: train folds,0.9969164582621779
+CO,s2_all,block CV 44 km: held-out,0.8368935320187129
+CO,s2_all,block CV 88 km: train folds,0.9966633916391017
+CO,s2_all,block CV 88 km: held-out,0.7100623916261868
+SO2,s2_all,Tamil Nadu (training cells),0.978489363831841
+SO2,s2_local_le38km,Tamil Nadu (training cells),0.9741116207501347
+SO2,s2_all,block CV 22 km: train folds,0.978265814843505
+SO2,s2_all,block CV 22 km: held-out,0.5865748445595469
+SO2,s2_all,block CV 44 km: train folds,0.9690167079570966
+SO2,s2_all,block CV 44 km: held-out,0.5598692750883995
+SO2,s2_all,block CV 88 km: train folds,0.9657059216274263
+SO2,s2_all,block CV 88 km: held-out,0.40527673583208945

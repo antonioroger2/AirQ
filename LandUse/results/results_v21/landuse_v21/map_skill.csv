@@ -1,0 +1,6 @@
+model,design,map_R2_oof
+EDN,A_landcover,0.388790755021198
+LightGBM,A_landcover,0.6947252701554814
+EDN,B_landcover+S2,0.6687792875614247
+LightGBM,B_landcover+S2,0.7661951160761493
+reference: v18 LightGBM / EDN on Sentinel-2 only,(44 km),

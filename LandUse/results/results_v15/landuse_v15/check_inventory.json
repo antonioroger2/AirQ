@@ -1,0 +1,18 @@
+{
+ "inventory": {
+  "n_files": 569,
+  "first": "s5p_20190101.tif",
+  "last": "s5p_20261011.tif",
+  "bands": 3,
+  "dtype": "float32",
+  "nodata": -Infinity,
+  "shape": "123x95"
+ },
+ "sentinel2": {
+  "cells": 10145,
+  "s2_nan_frac": 2.5437606321245172e-05,
+  "blue_refl_median": 0.055910696180920864,
+  "blue_refl_p99": 0.09695385098224363,
+  "nir_refl_median": 0.2336313397515859
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "args": {
+  "s5p_dir": "/kaggle/input/tamil-nadu-sentinel2-sentinel5p-airquality/s5p_composites",
+  "features": "/kaggle/input/airq-cv-s2-tile-cache-v12/cell_features.parquet",
+  "land_cells": "/kaggle/input/airq-cv-s2-tile-cache-v12/land_cells.npy",
+  "out": "/kaggle/working/landuse_v22",
+  "cache_dir": "/kaggle/input",
+  "horizon": 2030,
+  "min_obs": 15,
+  "block": 8,
+  "seeds": 3,
+  "workers": 4,
+  "io_workers": 4,
+  "step": 8
+ },
+ "minutes": 5.056891131401062
+}

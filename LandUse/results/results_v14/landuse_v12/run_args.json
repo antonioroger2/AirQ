@@ -1,0 +1,19 @@
+{
+ "s5p_dir": "/kaggle/input/tamil-nadu-sentinel2-sentinel5p-airquality/s5p_composites",
+ "out": "/kaggle/working/landuse_v12",
+ "seasons": "2023-01-01/2023-04-30,2023-06-01/2023-09-30",
+ "max_cloud": 20,
+ "per_tile": 3,
+ "max_tiles": 0,
+ "workers": 3,
+ "y0": 2019,
+ "y1": 2023,
+ "min_obs": 40,
+ "cache_dir": "/kaggle/input",
+ "seeds": 3,
+ "blocks": [
+  4,
+  8,
+  16
+ ]
+}

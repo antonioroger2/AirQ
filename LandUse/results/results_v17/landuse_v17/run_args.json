@@ -1,0 +1,31 @@
+{
+ "args": {
+  "s5p_dir": "/kaggle/input/tamil-nadu-sentinel2-sentinel5p-airquality/s5p_composites",
+  "features": "/kaggle/input/airq-cv-s2-tile-cache-v12/cell_features.parquet",
+  "land_cells": "/kaggle/input/airq-cv-s2-tile-cache-v12/land_cells.npy",
+  "out": "/kaggle/working/landuse_v17",
+  "y0": 2019,
+  "y1": 2023,
+  "fit_end": 2024,
+  "test_start": "2025-01-01",
+  "min_obs": 40,
+  "block": 8,
+  "gap_cells": 4
+ },
+ "phi_state": {
+  "5": 0.4448805570473584,
+  "10": 0.21476859153231997,
+  "15": 0.20014748667214402,
+  "30": 0.1227195433417152,
+  "60": 0.2206490842578293,
+  "120": 0.12048109215347881
+ },
+ "phi_pixel": {
+  "5": 0.10711071687340391,
+  "10": 0.0578696522849048,
+  "15": 0.04135201278217044,
+  "30": 0.01582807839257979,
+  "60": 0.042924341687125604,
+  "120": 0.019796645224210097
+ }
+}
