@@ -1278,7 +1278,7 @@ Scenario only; see §7u. Maps: `figures_final_maps_v33_filled.png`.
 4. **Appropriate claim for the paper:**
    - "Land-use growth has a positive, consistent effect on local NO₂ (≈0.3 % per pp of built-up growth within 16 km), visible over multi-year trends and robust to placebo and transfer tests.
    - It is too slow to improve 1–2-year forecasts beyond NO₂'s own dynamics.
-   - Its role is in multi-year scenarios: see §7ab."
+   - No 2030 figure is claimed (§7ab)."
 
 ## 7ab. What the 2030 number is, and how far to trust it (21 Dec 2026)
 
@@ -1295,7 +1295,7 @@ It is the extra NO₂ in 2030 relative to 2023 **if built-up area keeps growing 
 - **It is not a validated forecast.** The projection method failed its only real check: r −0.11 against observed 2024–25 changes (§7u).
 - The β range includes zero, and the spread between network members understates the true uncertainty.
 - It leaves out vehicle standards, power-plant changes, traffic and weather, any of which could outweigh 1–4 % over seven years.
-- **Use:** a what-if scenario ("roughly +1 to +4 % in fast-growing towns, uncertain"), never a headline prediction. The project's forecast goal is the 5–120 day forecast (v40).
+- **Do not cite these numbers** as a result, finding or forecast. They are model output on an assumed input (built-up trends continued in a straight line to 2030) and are kept here only as a record. The project's forecast goal is the 5–120 day forecast (v40).
 
 ## 8. Comparison with published work
 
