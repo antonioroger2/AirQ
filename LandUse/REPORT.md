@@ -1188,7 +1188,7 @@ Scenario only; see §7u. Maps: `figures_final_maps_v33_filled.png`.
 | 2 y, 2023 → 2024–25 (time+space) | −1.13 | 0.10 | 0.120 | **0.127** |
 
 - Continuing past trends is badly wrong (mean reversion, as v34 found).
-- Learned NO₂ dynamics give a real, modest forecast skill of 0.10–0.16, which plants and land-cover levels improve.
+- Learned NO₂ dynamics give a modest forecast skill of 0.10–0.16 from origins 2023–24 (≈0 from 2022 on held-out blocks; see the correction in §7aa), which plants and land-cover levels improve.
 
 **Land-use effect β** (% local NO₂ per pp of built-up growth within 16 km, net of everything else):
 
@@ -1207,7 +1207,7 @@ Scenario only; see §7u. Maps: `figures_final_maps_v33_filled.png`.
 **Reading it.**
 1. **Land use is not zero.** After removing NO₂ history, plants and space-for-time levels, built-up growth still raises local NO₂ (β 0.24–0.33 % per pp; neighbouring states 0.46–0.60), in line with the 0.34 regression estimate (v25).
 2. Over 1–2 years its share of the forecast is small, because built-up area changes slowly while NO₂ fluctuates. It contributes measurably at the 2-year horizon and in the neighbouring states.
-3. It accumulates. At ~1 pp/yr built growth (Hosur, Coimbatore, Madurai) the land-use term adds ≈0.25 %/yr, ≈1.5–2 % by 2030: the long-run scenario role.
+3. It accumulates. At ~1 pp/yr built growth (Hosur, Coimbatore, Madurai) the land-use term adds ≈0.15–0.25 %/yr; see §7ab for what this gives by 2030 and how uncertain it is.
 
 **2026–27 forecast map:** `figures_forecast_2026_27_v37.png`.
 - Mettur +5.7 % and Thoothukudi +2.5 % come from NO₂ dynamics around the plants.
@@ -1266,16 +1266,36 @@ Scenario only; see §7u. Maps: `figures_final_maps_v33_filled.png`.
 **Reading it (honest).**
 1. v38's significant 2-year gain (+0.9 / +1.8 / +2.4 %) **does not hold up**. With the longer land-cover history and one more training origin it shrinks to +0.3 % (n.s.), and the second 2-year origin shows none.
    - Its sign and size depend on which land-cover years define the growth rate and which origins are trained on: a fragile result, not to be claimed.
-2. **What is robust is the sign and size of the land-use effect**, not its forecast value:
-   - β is positive in every one of 17 estimates across v37–v39 (0.12–0.71 % per pp); matched NULLs are ≈ 0.
+2. **The sign of the land-use effect is more consistent than its forecast value, but it is likely rather than settled:**
+   - All 16 pooled estimates in v37–v39 are positive (0.12–0.39 % per pp; NULLs −0.04 to 0.08), but they share most of their data, only 4 have a CI above zero, and none of v39's do.
+   - By region: neighbouring states 0.24–0.71, Tamil Nadu −0.01 to 0.41 (two slightly negative, none significant).
+   - *Correction, 21 Dec 2026: an earlier text said "positive in every one of 17 estimates". That was wrong.*
    - It agrees with the independent trend regression (0.34, v25) and v35's growth network.
    - Individual CIs are wide once NO₂ history is controlled (often including 0).
-3. **Forecast skill comes from NO₂ dynamics** (mean reversion, current state, background) plus static plant and land-cover levels: 10–16 % MSE reduction at 1 year.
+3. **Forecast skill comes from NO₂ dynamics** (mean reversion, current state, background) plus static plant and land-cover levels: 11–18 % MSE reduction from origins 2023 and 2024.
+   - From origin 2022 on held-out blocks it is only +2 % at 1 year and **−12 % (worse than no change)** at 2 years. *Correction, 21 Dec 2026: this was left out before.*
    - Over 1–2 years, land-use growth adds nothing reliably detectable, because built-up area changes by ~1 pp/yr while local NO₂ varies by several % per year.
 4. **Appropriate claim for the paper:**
    - "Land-use growth has a positive, consistent effect on local NO₂ (≈0.3 % per pp of built-up growth within 16 km), visible over multi-year trends and robust to placebo and transfer tests.
    - It is too slow to improve 1–2-year forecasts beyond NO₂'s own dynamics.
-   - Its role is in multi-year scenarios: ≈+1–2 % by 2030 in the fastest-growing towns."
+   - Its role is in multi-year scenarios: see §7ab."
+
+## 7ab. What the 2030 number is, and how far to trust it (21 Dec 2026)
+
+It is the extra NO₂ in 2030 relative to 2023 **if built-up area keeps growing along each cell's past trend and nothing else changes**. Two methods give different sizes:
+
+| Town | Network (v31 / v33 / v35) | Measured effect β × growth (v39; 95 % range) |
+|---|---|---|
+| Hosur | +2.6 / +3.5 / +3.7 % | +1.5 % (−0.3 to +2.8) |
+| Coimbatore | +3.0 / +3.6 / +3.5 % | +1.3 % (−0.3 to +2.4) |
+| Madurai | +3.8 / +3.7 / +2.8 % | +1.1 % (−0.2 to +2.0) |
+| Neyveli | — / −0.5 / +1.3 % | +1.7 % (−0.4 to +3.2) |
+| Tamil Nadu mean | +1.2 / +1.3 / +1.2 % | not defined (β measures local excess only) |
+
+- **It is not a validated forecast.** The projection method failed its only real check: r −0.11 against observed 2024–25 changes (§7u).
+- The β range includes zero, and the spread between network members understates the true uncertainty.
+- It leaves out vehicle standards, power-plant changes, traffic and weather, any of which could outweigh 1–4 % over seven years.
+- **Use:** a what-if scenario ("roughly +1 to +4 % in fast-growing towns, uncertain"), never a headline prediction. The project's forecast goal is the 5–120 day forecast (v40).
 
 ## 8. Comparison with published work
 

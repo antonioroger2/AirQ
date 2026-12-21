@@ -10,7 +10,8 @@ Main line of the project: how land-use growth relates to local tropospheric NO�
 
 Data are not in the repository (see `docs/dataset.md`); runs are on Kaggle. No weather or reanalysis (ERA5) inputs are used anywhere.
 
-## Current conclusions (v39)
-- Built-up growth has a positive, consistent effect on local NO₂: ≈0.3 % per percentage point of built-up growth within 16 km. It is positive in all 17 double-ML estimates, matched NULLs ≈ 0, and agrees with the trend regression (0.34).
-- 1–2-year NO₂ forecasts get their skill (10–16 % MSE reduction vs no change) from NO₂'s own dynamics, plus static plant and land-cover levels. Land-use growth does not reliably improve them; v38's 2-year gain did not replicate in v39.
-- Land-use growth matters for multi-year scenarios: ≈ +1–2 % local NO₂ by 2030 in the fastest-growing towns. The 2030 maps are scenarios, not validated forecasts (v34).
+## Current conclusions (v39, corrected 21 Dec 2026)
+- **Land-use effect:** built-up growth probably raises local NO₂, by ≈0.3 % per percentage point within 16 km. All 16 pooled double-ML estimates are positive (0.12–0.39), but they overlap heavily, only 4 have a CI above zero, and it is not significant within Tamil Nadu.
+- **1–2-year forecasts:** error is 11–18 % lower than "no change" from origins 2023–24, but from 2022 only +2 % at 1 year and −12 % (worse) at 2 years on held-out areas. Land-use growth does not reliably improve them.
+- **2030 maps are what-if scenarios, not forecasts:** roughly +1 to +4 % in the fastest-growing towns depending on the method; the method failed its one real check (v34).
+- **Next:** v40, NO₂ forecasts at 5–120 days with land use as the base layer.
