@@ -1,7 +1,7 @@
 {
  "id": "antonioroger2/airq-landuse-cpu",
  "title": "AirQ Landuse CPU",
- "code_file": "airq_landuse_v40.ipynb",
+ "code_file": "airq_landuse_v41.ipynb",
  "language": "python",
  "kernel_type": "notebook",
  "is_private": true,
@@ -14,6 +14,8 @@
   "antonioroger2/airq-cv-model-weights"
  ],
  "competition_sources": [],
- "kernel_sources": [],
+ "kernel_sources": [
+  "antonioroger2/airq-s2-dynamic"
+ ],
  "model_sources": []
 }

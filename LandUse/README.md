@@ -12,6 +12,7 @@ Data are not in the repository (see `docs/dataset.md`); runs are on Kaggle. No w
 
 ## Current conclusions (v40, 21 Dec 2026)
 - **5–120 day forecast (v40, main result):** error is 7–12 % lower than the "seasonal average + recent NO₂" baseline for the mean of the next 5, 15 and 30 days (2025–26, CIs above zero, same direction in 2023–24). At 60–120 days the gain is not significant.
+- **Changing surface indexes (v41):** 5-day NDVI, NDBI, NBR and others did not improve the forecast, so v40 stays the model. Its 80 % and 95 % ranges held 80–84 % and 96–97 % of 2025–26 outcomes.
 - **Land use in that forecast:** no reliable gain where a cell has years of NO₂ history. With no history, land use and power-plant data together cut the base layer's error by 28 % (location alone: 8 %).
 - **Seeing NO₂ directly in Sentinel-2:** works at Riyadh PP9, a published case; no NO₂ dip at Neyveli. Rules and evidence: [RULE.md](RULE.md).
 - **Land-use effect:** built-up growth probably raises local NO₂, by ≈0.3 % per percentage point within 16 km. All 16 pooled double-ML estimates are positive (0.12–0.39), but they overlap heavily, only 4 have a CI above zero, and it is not significant within Tamil Nadu.

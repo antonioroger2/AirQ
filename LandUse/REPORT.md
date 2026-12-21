@@ -1340,6 +1340,37 @@ Strictly forward: each origin year uses only earlier years. 8,787 cells; log NO�
 
 **Latest forecast** (origin 11 Oct 2026): `results/results_v40/landuse_v40/latest_forecast.png`. Its outcome is not yet observed.
 
+## 7ad. Kaggle version 41 (CPU): changing surface reflectance, forecast ranges and a ceiling test
+
+**Question.** Do 5-day Sentinel-2 indexes (NDVI, NDRE, NDMI, NDBI, MNDWI, BSI, NBR, NBR2, albedo; departures from each cell's own season) improve the v40 forecast?
+
+**Leak audit first** (`s2_dynamic.py`). 12–65 % of valid pixels, by month, exactly repeat another date. The direction of filling is unknown, so all repeated pixels were dropped (73 % of cell-windows remain). `S2_lag` uses only images at least 30 days old; `S2_shuf` uses last year's as a control.
+
+**Answer: no.** Error cut against v40 (`FULL`), all cells, 5 km, 95 % CI:
+
+| Mean of next | 2023–24, S2_now | 2025–26, S2_now | 2025–26, last year's S2 (control) |
+|---|---|---|---|
+| 5 days | −0.4 (−2.5 to 1.1) | −1.1 (−2.8 to 0.6) | 0.0 |
+| 15 days | −2.3 (−6.9 to 1.7) | −3.9 (−7.7 to 0.1) | −0.3 |
+| 30 days | −3.8 (−8.3 to 0.7) | **−8.0 (−14.3 to −1.1)** | +1.6 |
+| 60 days | +2.9 (−2.4 to 8.8) | −7.1 (−14.7 to 1.2) | +1.7 |
+| 120 days | +11.0 (−2.3 to 21.5) | −6.0 (−30.9 to 18.7) | +1.2 |
+
+- No gain in 2023–24 is significant, so by the rule set beforehand **v40 stays the model**. In 2025–26 the added indexes made most forecasts slightly worse, and real recent images did no better than last year's.
+- This concerns *changes* in the surface. The static land map is a separate result (§7b) and is unaffected.
+
+**Forecast ranges are trustworthy.** 2025–26 coverage of the v40 model: the 80 % range holds 80–84 % of outcomes and the 95 % range 96–97 %. Weak spot: 120-day means in 2023–24 (69 % and 90 %).
+
+**Where the remaining error is** (2025–26 R² if part of the future were known perfectly; not achievable forecasts):
+
+| | v40 | + area-wide swing known | + 100 km pattern known | + 25 km pattern known |
+|---|---|---|---|---|
+| 5-day map | 0.440 | 0.509 | 0.583 | 0.699 |
+| 30-day mean | 0.698 | 0.756 | 0.795 | 0.848 |
+| 120-day mean | 0.815 | 0.894 | 0.914 | 0.940 |
+
+Even with the future 25 km pattern known exactly, a 5-day map would reach only about 0.70; the rest is finer detail and retrieval noise.
+
 ## 8. Comparison with published work
 
 **Why the numbers are not directly comparable.** Most published Sentinel-2 air-quality work:
