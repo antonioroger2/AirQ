@@ -149,12 +149,46 @@ Each rule is marked **[physics]** (published), **[measured]** (our own results) 
 - **R32 [measured].** Describe the daily link as haze and smoke travelling with the gas, not as gas absorbing light, except in strong plumes like Riyadh.
 - **R33 [design].** For SO₂ the realistic target is the *source* (a plant that emits it), not the daily amount.
 
+## 7c. Evidence: the worldwide model on countries it never saw
+
+`spectral_net.py` (SpectralNet): 499 places, 4,787 S2 images, 137 countries. Whole countries are held out in 5 groups, with all of India in one group and nothing within 250 km of a test country used for training. Inputs: 13 S2 bands, MODIS 8.6/11/12 µm, sun height, day of year. No S5P, weather, coordinates or country.
+
+**R² on unseen countries, by forecast lead (days)**
+
+| Gas | 0 | 5 | 15 | 30 | 60 | 120 | Simple tree model on the same bands, 0 / 120 days |
+|---|---|---|---|---|---|---|---|
+| NO₂ | 0.24 | 0.26 | 0.24 | 0.24 | 0.22 | 0.21 | 0.23 / 0.19 |
+| SO₂ | 0.07 | 0.17 | 0.15 | 0.17 | 0.16 | 0.13 | 0.08 / 0.13 (season alone: 0.08 / 0.04) |
+| CO | 0.52 | 0.43 | 0.42 | 0.39 | 0.34 | 0.29 | 0.55 / 0.34 |
+
+- **What each part adds (R², 95 % CI by place).** That day's light beats the wrong day for CO (+0.17 at 0 days, +0.05 at 30 days) and slightly for NO₂ (+0.035 at 0 days, about 0 later). Blue bands from the right day add +0.03 for NO₂ at every lead and +0.16 for CO at 0 days. The 8.6 µm band adds +0.02 for NO₂ and +0.005 to +0.023 for SO₂. The no-blue land branch alone scores 0.08 lower for NO₂.
+- **The deep model does not beat the simple tree model** on the same bands. For CO it is slightly worse.
+- **India held out:** NO₂ R² 0.14 at 0 days, falling to 0.05 at 120 days. **Tamil Nadu:** the overall level is wrong (R² below 0), but differences between places inside a tile are right (R² 0.05 to 0.17).
+- **Knowing the place's own past S5P** gives R² 0.54–0.68 for NO₂. That is not allowed at use time, but it shows how much is still missing.
+- **Ranges** are slightly too narrow for NO₂ (75 % inside the 80 % range, 91 % inside the 95 % range).
+
+**Finding thermal plants of 500 MW or more, never trained on that country**
+
+| Region | Plant output, S2 only (AUC) | S5P NO₂ map (AUC, not allowed at use) |
+|---|---|---|
+| All countries | **0.91** | 0.88 |
+| India | 0.89 | 0.92 |
+| Tamil Nadu | **0.97** | 0.95 |
+
+Tamil Nadu ranks, out of 400 cells per tile: Tuticorin 1,000 MW **1st**, Mettur 4th, Neyveli 8th, 10th and 24th (67th for one unit), North Chennai 12th. Precision is still low: average precision 0.05 against 0.003 by chance, so many false alarms.
+
+**Rules that follow**
+- **R36 [measured].** S2 alone, in a country never seen, finds large thermal plants about as well as the S5P NO₂ map does.
+- **R37 [measured].** S2 alone gives modest gas levels in unseen countries (NO₂ R² about 0.2, CO 0.3–0.5). Only CO, and NO₂ on the same day, use that day's light. The rest comes from the type of place and season.
+- **R38 [measured].** SO₂ beyond season is not proven. Do not claim SO₂ amounts.
+- **R39 [design].** Keep both the deep model and the tree model and report both, since neither clearly wins.
+
 ## 8. Build order
 
 1. ~~Direct-gas test at Neyveli.~~ With haze fitted separately, NO₂ plumes are found at Neyveli, Mettur and 8 other Indian plants (section 7a).
 2. ~~All 13 bands against three gases in Tamil Nadu.~~ Done, section 7b.
 3. ~~Collect other regions.~~ Done: 499 places in about 138 countries, up to 10 dates each.
-4. One deep model (`spectral_net.py`) for three gases, 0–120 days and plant finding, tested on left-out countries. Running.
+4. ~~One deep model for three gases, 0–120 days and plant finding, tested on left-out countries.~~ Done, section 7c.
 5. Final model, frozen, with one report of everything that passed and failed.
 
 **Source for the direct method:** Varon et al. 2024, *Quantifying NOx point sources with Landsat and Sentinel-2 satellite observations of NO₂ plumes*, PNAS, [doi:10.1073/pnas.2317077121](https://doi.org/10.1073/pnas.2317077121). Main text read; its supplement was not.
