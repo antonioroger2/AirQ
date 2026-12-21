@@ -1297,6 +1297,49 @@ It is the extra NO₂ in 2030 relative to 2023 **if built-up area keeps growing 
 - It leaves out vehicle standards, power-plant changes, traffic and weather, any of which could outweigh 1–4 % over seven years.
 - **Do not cite these numbers** as a result, finding or forecast. They are model output on an assumed input (built-up trends continued in a straight line to 2030) and are kept here only as a record. The project's forecast goal is the 5–120 day forecast (v40).
 
+## 7ac. Kaggle version 40 (CPU): NO₂ forecasts at 5–120 days with land use as the base layer
+
+**Model** (`landuse_v40.py`, tests in `test_landuse_v40.py`). No weather or ERA5.
+1. **Base:** each cell's seasonal climatology, shrunk towards the one land use predicts for it (Sentinel-2, io-lulc, power plants; out of fold on 44 km blocks).
+2. **State layer:** recent NO₂ anomalies (cell; 15, 25 and 100 km; state-wide), 30/90/365-day means, CO, SO₂, season, land cover and built-up growth. A linear model and a LightGBM, weighted by their skill on left-out years.
+
+Strictly forward: each origin year uses only earlier years. 8,787 cells; log NO₂. The baseline to beat is seasonal climatology + damped last anomaly.
+
+**Final test, origins in 2025–26, 5 km cells:**
+
+| Target | Days | Climatology R² | Baseline R² | **v40 R²** | Error cut vs baseline (95 % CI) | Median error |
+|---|---|---|---|---|---|---|
+| Mean of next d days | 5 | 0.378 | 0.399 | **0.440** | **6.8 % (3.8–10.5)** | 19.5 % |
+| | 15 | 0.510 | 0.522 | **0.562** | **8.5 % (4.1–14.1)** | 15.3 % |
+| | 30 | 0.646 | 0.656 | **0.698** | **12.1 % (5.5–19.0)** | 12.8 % |
+| | 60 | 0.738 | 0.745 | 0.776 | 12.1 % (−0.6–23.5) | 11.5 % |
+| | 120 | 0.791 | 0.796 | 0.815 | 9.3 % (−4.7–20.6) | 10.1 % |
+| Single 5-day map d days ahead | 15 | 0.379 | 0.384 | **0.411** | **4.3 % (1.4–7.5)** | 20.4 % |
+| | 30 | 0.376 | 0.381 | **0.398** | **2.7 % (0.4–5.3)** | 21.0 % |
+| | 60 | 0.364 | 0.365 | 0.382 | 2.6 % (0.0–5.7) | 21.7 % |
+| | 120 | 0.344 | 0.345 | 0.358 | 2.0 % (−0.8–5.2) | 22.5 % |
+
+- **Development years 2023–24 agree up to 30 days** (means +4.7 % and +7.4 % at 15 and 30 days; 5-day map +4.1 %; all CIs above 0). At 60–120 days the gain is not significant in either period.
+- Tamil Nadu alone, 2025–26: R² 0.405 / 0.545 / 0.680 / 0.753 / 0.792 (5-day map, then 15–120-day means); error cut +7.1 / +9.8 / +14.4 % at 5 / 15 / 30 days, CIs above 0.
+- **Read the high R² with care.** Most of it is knowing which places and seasons are high: climatology alone gives 0.79 at 120 days. The model's own contribution is the error cut.
+- 2025–26 had been used by v17 and the baseline study, so it is not a pristine test set.
+
+**What land use adds** (error cut):
+
+| Comparison | Result |
+|---|---|
+| Full model vs same model without land use, 2025–26 | −0.0 to +0.8 %; no CI above 0 |
+| — same, 2023–24 | −10.2 to +1.5 %; mostly slightly **worse** |
+| Neighbouring states, 30–120-day means, 2025–26 | +1.1 to +2.6 % (CIs above 0), not repeated in 2023–24 |
+| Built-up growth input | no reliable effect |
+| **Base layer, cells with no NO₂ history** | **28 % less error** than no land use (location only: 8 %; shuffled: −1 %) |
+| Base layer, one year of history | 2.6 % less error (location only: 1.5 %) |
+
+- Land use predicts 79 % of the variance of the cells' mean seasonal level on held-out blocks. Six years of a cell's own NO₂ already contain that information, so **with full history land use adds nothing reliable to the forecast**.
+- Its measurable value is where NO₂ history is missing. That test covers the base layer only, not the full 5–120 day forecast. Sentinel-5P covers every cell here, so it shows what the model has learned rather than an operational need.
+
+**Latest forecast** (origin 11 Oct 2026): `results/results_v40/landuse_v40/latest_forecast.png`. Its outcome is not yet observed.
+
 ## 8. Comparison with published work
 
 **Why the numbers are not directly comparable.** Most published Sentinel-2 air-quality work:
