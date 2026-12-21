@@ -1,6 +1,8 @@
 # RULE.md: how AirQ learns gas from Sentinel-2
 
-**Goal.** Give the model Sentinel-2 (S2) bands from a place it has never seen, including another country. It should estimate the NO₂ there, flag pollution that is too high for the land around it (something like Neyveli), and forecast it 5–120 days ahead. Sentinel-5P (S5P) is the teacher during training, not a required input afterwards.
+**Goal.** Give the model Sentinel-2 (S2) bands from a place it has never seen, including another country. It should forecast NO₂, SO₂ and CO there 5–120 days ahead, and flag pollution that is too high for the land around it (something like Neyveli or Tuticorin). It learns from all S2 bands, their combinations and how the gases relate to them. Sentinel-5P (S5P) is the teacher during training only, not an input afterwards.
+
+**"Land use" here means the full S2 spectrum**: all 13 bands, not RGB, land classes or a few chosen indexes.
 
 Each rule is marked **[physics]** (published), **[measured]** (our own results) or **[design]** (our choice, still to be tested).
 
@@ -11,8 +13,8 @@ Each rule is marked **[physics]** (published), **[measured]** (our own results) 
 | Gas | Direct signal in S2? | Rule |
 |---|---|---|
 | NO₂ | **Yes, weak.** It absorbs blue light: strongest in B1 (443 nm), weaker in B2 (490 nm), close to nothing in red | Use B1 and B2 for direct detection, strong plumes only |
-| SO₂ | No useful signal. It absorbs in the ultraviolet, below S2's range | Never claim direct detection |
-| CO | No useful signal. Its lines are too weak and narrow for S2's wide bands | Never claim direct detection |
+| SO₂ | No useful signal. It absorbs in the ultraviolet, below S2's range (S2 has **no** UV band) | Never claim S2 sees it. Added from another satellite: MODIS emissivity at 8.6 µm, a band where SO₂ absorbs. Proven for volcanoes, not for power plants |
+| CO | No useful direct signal. Its lines are too weak and narrow for S2's wide bands | Use the **indirect** link through haze and smoke (section 7b), and call it indirect |
 
 - **R1 [physics].** NO₂ makes B1 and B2 **darker**. It is a dip, not a peak.
 - **R2 [physics].** A strong power-plant plume (0.002 mol/m²) removes up to about 9 % of B1 light. Published detection limit: about 500 kg NOx per hour, over bright, even ground.
@@ -93,16 +95,42 @@ Each rule is marked **[physics]** (published), **[measured]** (our own results) 
 - **Weak spots:** only one Tamil Nadu control had enough scenes (16; two others had 2 each). The Cuddalore plant gave none, because too many pixels were masked. B1 − B2 was calculated after seeing the result.
 
 **Rules that follow**
-- **R26 [measured].** Do not use a direct NO₂ dip from S2 as an input for Tamil Nadu. Land use, a plant list and S5P carry that job.
+- **R26 [reopened].** The simple one-band dip fails under haze, so do not use it alone in India. The direct branch **stays in the project**: a method that fits NO₂ and haze together is being tested at 14 Indian, 3 South African and 2 Saudi plants, each with a matched no-plant site (`s2_no2_plume2.py`).
+- **R26a [design].** Fit NO₂ and haze together. NO₂ removes a fraction of the light, mostly in B1; haze adds light smoothly across B1–B4. On made-up images this recovers NO₂ even when the plume looks brighter overall.
+- **R26b [design].** Add a known plume to the real images and check how much of it comes back. This gives each site its own detection limit.
 - **R27 [measured].** Require B1 dip > B2 dip before calling anything NO₂. Equal change in both bands means haze, not gas.
 - **R28 [design].** Test the *brightening* as a plume clue at other coal plants before using it. It would indicate a smoky plant, not a gas amount.
 - **R29 [design].** Keep the direct-gas branch for bright, dry regions such as Riyadh, when training goes beyond India.
 
+## 7b. Evidence so far: do the bands carry the gas of that day?
+
+`s2_bands13_learn.py`: all 13 bands and all their pair ratios against same-day S5P gas, Tamil Nadu region. 1.57 million cell-days on 1,021 days, tested on hidden 88 km blocks in hidden years. "Wrong day" gives the model the same cell on another date, so it knows the land but not that day's air. The pass rule was fixed before the run.
+
+**Predicting how far a gas is from normal for that cell (R²)**
+
+| Gas | That day's bands | Wrong day | Gain from the right day (95 % CI) | Loss without blue bands | That day beats wrong day? |
+|---|---|---|---|---|---|
+| CO | **0.130** | −0.094 | +0.224 (0.160 to 0.280) | 0.161 | **Yes** |
+| NO₂ | −0.026 | −0.071 | +0.045 (0.019 to 0.076) | 0.029 | Yes, but R² is below 0, so not usable alone |
+| SO₂ | −0.019 | −0.012 | −0.007 (−0.013 to 0.000) | 0.005 | **No** |
+
+- **CO is readable from S2, indirectly.** On high-CO days the raw blue band (B1) gets **brighter** (+3.0 % per typical CO swing) and the water-vapour band (B9) changes too. That fits haze and smoke arriving with CO, plus dry air. It is not light absorbed by CO.
+- **NO₂ is not seen directly.** Real NO₂ would make B1 darker. After removing what the red and infrared bands show, B1 gets slightly brighter (+0.30 %, 0.13 to 0.45). The expected darkening for ordinary NO₂ swings is only 0.04 %, too small to separate from haze.
+- **SO₂ fails.** The 8.6 µm band adds +0.0075 R² to the SO₂ level (0.0046 to 0.0105), but R² stays below 0. For daily changes its gain is not proven.
+- **All 13 bands beat the old 6** for the gas level of unseen areas: +0.22 R² for NO₂, +0.035 for CO and +0.010 for SO₂. Single-day NO₂ and SO₂ stay near R² 0 either way.
+
+**Rules that follow**
+- **R30 [measured].** Use all 13 bands, never the old 6.
+- **R31 [measured].** Every claim that S2 "reads" a gas must beat the wrong-day test.
+- **R32 [measured].** Describe the daily link as haze and smoke travelling with the gas, not as gas absorbing light, except in strong plumes like Riyadh.
+- **R33 [design].** For SO₂ the realistic target is the *source* (a plant that emits it), not the daily amount.
+
 ## 8. Build order
 
-1. ~~Direct-gas test at Neyveli.~~ Done: works at Riyadh, not at Neyveli, so part B is left out for India.
-2. Parts A + C + D on the current region, with all NO₂ history hidden for whole areas.
-3. Collect more regions, retrain, and test on left-out countries.
-4. Final model, frozen, with one report of everything that passed and failed.
+1. ~~Direct-gas test at Neyveli.~~ First method works at Riyadh, not at Neyveli. Second method, with haze separated, is running.
+2. ~~All 13 bands against three gases in Tamil Nadu.~~ Done, section 7b.
+3. ~~Collect other regions.~~ Done: 499 places in about 138 countries, up to 10 dates each.
+4. One deep model (`spectral_net.py`) for three gases, 0–120 days and plant finding, tested on left-out countries. Running.
+5. Final model, frozen, with one report of everything that passed and failed.
 
 **Source for the direct method:** Varon et al. 2024, *Quantifying NOx point sources with Landsat and Sentinel-2 satellite observations of NO₂ plumes*, PNAS, [doi:10.1073/pnas.2317077121](https://doi.org/10.1073/pnas.2317077121). Main text read; its supplement was not.
