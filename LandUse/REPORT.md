@@ -1332,10 +1332,10 @@ Strictly forward: each origin year uses only earlier years. 8,787 cells; log NO�
 | — same, 2023–24 | −10.2 to +1.5 %; mostly slightly **worse** |
 | Neighbouring states, 30–120-day means, 2025–26 | +1.1 to +2.6 % (CIs above 0), not repeated in 2023–24 |
 | Built-up growth input | no reliable effect |
-| **Base layer, cells with no NO₂ history** | **28 % less error** than no land use (location only: 8 %; shuffled: −1 %) |
+| **Base layer, cells with no NO₂ history** | **28 % less error** than no land use (location only: 8 %; shuffled: −1 %). **Includes power-plant exposure**, so not land use alone |
 | Base layer, one year of history | 2.6 % less error (location only: 1.5 %) |
 
-- Land use predicts 79 % of the variance of the cells' mean seasonal level on held-out blocks. Six years of a cell's own NO₂ already contain that information, so **with full history land use adds nothing reliable to the forecast**.
+- Land use **plus power-plant exposure** predicts 79 % of the variance of the cells' mean seasonal level on held-out blocks. Six years of a cell's own NO₂ already contain that information, so **with full history land use adds nothing reliable to the forecast**.
 - Its measurable value is where NO₂ history is missing. That test covers the base layer only, not the full 5–120 day forecast. Sentinel-5P covers every cell here, so it shows what the model has learned rather than an operational need.
 
 **Latest forecast** (origin 11 Oct 2026): `results/results_v40/landuse_v40/latest_forecast.png`. Its outcome is not yet observed.
