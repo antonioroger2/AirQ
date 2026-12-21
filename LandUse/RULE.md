@@ -95,12 +95,36 @@ Each rule is marked **[physics]** (published), **[measured]** (our own results) 
 - **Weak spots:** only one Tamil Nadu control had enough scenes (16; two others had 2 each). The Cuddalore plant gave none, because too many pixels were masked. B1 − B2 was calculated after seeing the result.
 
 **Rules that follow**
-- **R26 [reopened].** The simple one-band dip fails under haze, so do not use it alone in India. The direct branch **stays in the project**: a method that fits NO₂ and haze together is being tested at 14 Indian, 3 South African and 2 Saudi plants, each with a matched no-plant site (`s2_no2_plume2.py`).
+- **R26 [measured].** The simple one-band dip fails under haze, so do not use it alone in India. Fitting NO₂ and haze together works (section 7a).
 - **R26a [design].** Fit NO₂ and haze together. NO₂ removes a fraction of the light, mostly in B1; haze adds light smoothly across B1–B4. On made-up images this recovers NO₂ even when the plume looks brighter overall.
 - **R26b [design].** Add a known plume to the real images and check how much of it comes back. This gives each site its own detection limit.
 - **R27 [measured].** Require B1 dip > B2 dip before calling anything NO₂. Equal change in both bands means haze, not gas.
 - **R28 [design].** Test the *brightening* as a plume clue at other coal plants before using it. It would indicate a smoky plant, not a gas amount.
 - **R29 [design].** Keep the direct-gas branch for bright, dry regions such as Riyadh, when training goes beyond India.
+
+## 7a. Evidence: NO₂ plumes at Indian plants, with haze separated
+
+`s2_no2_plume2.py`: raw L1C images, B1–B4 fitted together as *NO₂ absorption* (strongest in B1) plus *haze* (smooth across bands). Each plant has a matched site without a plant. The primary test was fixed before the run: NO₂ strength at Indian coal plants minus their matched sites.
+
+| Result | Value |
+|---|---|
+| **Indian coal plants minus matched sites (primary)** | **+1.18** (95 % CI 0.63 to 1.67), 6 of 6 pairs positive, p = 0.016 |
+| South African coal plants minus matched sites | +0.32 (0.00 to 0.64), 2 of 2 positive, p = 0.26 |
+| Plants with a downwind NO₂ plume (p = 0.02 each) | Neyveli 1.55, Mettur 1.38, Rayalaseema 1.35, Raichur 1.09, Chandrapur 1.00, Tirora 0.66, Vindhyachal 0.61, Kudgi 0.50, Bellary 0.43, Ramagundam 0.35, Riyadh PP8 0.34, Matimba 0.88 |
+| No plume found | Thoothukudi 0.04 (only 23 usable images), Vallur 0.16, Kendal 0.14 |
+| Matched no-plant sites | none shows a plume; NO₂ strength −0.58 to +0.25 |
+| Same images with the wrong wind | NO₂ strength close to 0 at every site |
+| A known plume added to the real images | recovered at every site (e.g. Neyveli 4.43 added, 4.29 found) |
+
+(NO₂ strength: light removed in B1 by NO₂, in 0.01 % units.)
+
+- **The earlier Neyveli failure is explained.** The haze from the plant made the area brighter and hid the NO₂. With haze fitted separately, Neyveli shows a clear NO₂ plume downwind.
+- **Rough emission sizes:** 220–1,080 kg NOx per hour, from comparing each plume with the added one. Detection limit about 100–600 kg/h per site. These are rough and not checked against reported emissions.
+- **Weak spots:** only 6 Indian pairs had both sites usable (several control sites and 4 plants failed to load). Riyadh PP9 failed to load in this run. Haze and NO₂ are separated by a model; if real haze does not follow it, some haze could be counted as NO₂. The wrong-wind and no-plant checks argue against that, but do not rule it out.
+
+**Rules that follow**
+- **R34 [measured].** S2 can see NO₂ **directly** downwind of large Indian coal plants once haze is fitted separately. This holds for many images averaged by wind direction, not for one image.
+- **R35 [design].** The deep model gets this direct plume reading as an extra input target, so "S2 sees the gas" rests on physics, not only on recognising land.
 
 ## 7b. Evidence so far: do the bands carry the gas of that day?
 
@@ -127,7 +151,7 @@ Each rule is marked **[physics]** (published), **[measured]** (our own results) 
 
 ## 8. Build order
 
-1. ~~Direct-gas test at Neyveli.~~ First method works at Riyadh, not at Neyveli. Second method, with haze separated, is running.
+1. ~~Direct-gas test at Neyveli.~~ With haze fitted separately, NO₂ plumes are found at Neyveli, Mettur and 8 other Indian plants (section 7a).
 2. ~~All 13 bands against three gases in Tamil Nadu.~~ Done, section 7b.
 3. ~~Collect other regions.~~ Done: 499 places in about 138 countries, up to 10 dates each.
 4. One deep model (`spectral_net.py`) for three gases, 0–120 days and plant finding, tested on left-out countries. Running.
