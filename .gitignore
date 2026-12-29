@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+build/
+*.npy
+*.npz
+*.pt
+kaggle.json
+.DS_Store
