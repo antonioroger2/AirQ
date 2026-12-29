@@ -76,7 +76,7 @@ def test_scores(world, tmp_path):
             part = {k: v[i].astype(np.float16) for k, v in dict(extra, total=good, land=good).items()}
             np.savez(folder / f"pred_{tag}_{f}.npz", rows=i, **part)
     out = run_script(tmp_path, "score", jobs.script("final-score"), "out")
-    first = lambda text: [float(q) for q in next(l for l in out.splitlines() if l.startswith(text))[54:].split()]
+    first = lambda text: [float(q) for q in next(l for l in out.splitlines() if l.startswith(text))[62:].split()]
     assert np.allclose(first("NO2 MODEL 1, networks alone"), 0.75, atol=0.03)  # error 0.5 squared = 0.25
     assert np.allclose(first("NO2 MODEL 1 (networks + simple"), 0.9375, atol=0.02)  # half of that error
     assert "SCORES DONE" in out and "MODEL 2 (reads S5P)" in out

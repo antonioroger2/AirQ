@@ -1,0 +1,347 @@
+=== MODEL 1: all never-seen places ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 1 (networks + simple model)                          0.458  0.544  0.537  0.533  0.518  0.503
+NO2 MODEL 1, networks alone                                    0.459  0.547  0.540  0.537  0.522  0.506
+NO2 simple model alone                                         0.391  0.462  0.455  0.450  0.435  0.426
+NO2 small networks alone                                       0.454  0.542  0.535  0.533  0.517  0.500
+NO2 small networks without sun numbers                         0.448  0.534  0.525  0.519  0.496  0.478
+NO2 networks, land branch only (no blue)                       0.437  0.524  0.518  0.516  0.501  0.481
+NO2 networks, past images hidden                               0.445      -      -  0.515      -      -
+NO2 networks, picture of another date                          0.398      -      -  0.504      -      -
+NO2 networks, only the blue bands of another date              0.448      -      -  0.531      -      -
+NO2 networks, pictures of ANOTHER PLACE                       -0.418      -      - -0.471      -      -
+NO2 MODEL 1 networks, UNSEEN COUNTRIES                         0.372  0.428  0.423  0.416  0.398  0.388
+NO2 unseen countries, past images hidden                       0.363      -      -  0.401      -      -
+NO2 unseen countries, picture of another date                  0.316      -      -  0.385      -      -
+NO2 unseen countries, only the blue bands of another date      0.360      -      -  0.408      -      -
+NO2 unseen countries, pictures of ANOTHER PLACE               -0.314      -      - -0.345      -      -
+SO2 MODEL 1 (networks + simple model)                          0.154  0.170  0.188  0.179  0.175  0.176
+SO2 MODEL 1, networks alone                                    0.134  0.148  0.167  0.161  0.154  0.148
+SO2 simple model alone                                         0.141  0.157  0.172  0.160  0.161  0.170
+SO2 small networks alone                                       0.131  0.145  0.163  0.158  0.152  0.146
+SO2 small networks without sun numbers                         0.115  0.126  0.142  0.124  0.101  0.083
+SO2 networks, land branch only (no blue)                       0.114  0.126  0.144  0.140  0.139  0.132
+SO2 networks, past images hidden                               0.122      -      -  0.146      -      -
+SO2 networks, picture of another date                          0.107      -      -  0.138      -      -
+SO2 networks, only the blue bands of another date              0.128      -      -  0.155      -      -
+SO2 networks, pictures of ANOTHER PLACE                       -0.034      -      - -0.028      -      -
+SO2 MODEL 1 networks, UNSEEN COUNTRIES                         0.066  0.072  0.084  0.078  0.075  0.091
+SO2 unseen countries, past images hidden                       0.059      -      -  0.071      -      -
+SO2 unseen countries, picture of another date                  0.041      -      -  0.057      -      -
+SO2 unseen countries, only the blue bands of another date      0.060      -      -  0.071      -      -
+SO2 unseen countries, pictures of ANOTHER PLACE               -0.034      -      - -0.027      -      -
+CO  MODEL 1 (networks + simple model)                          0.718  0.690  0.677  0.657  0.634  0.594
+CO  MODEL 1, networks alone                                    0.700  0.670  0.656  0.635  0.607  0.561
+CO  simple model alone                                         0.668  0.637  0.628  0.607  0.586  0.551
+CO  small networks alone                                       0.697  0.668  0.652  0.631  0.602  0.553
+CO  small networks without sun numbers                         0.665  0.640  0.625  0.600  0.560  0.492
+CO  networks, land branch only (no blue)                       0.598  0.605  0.596  0.580  0.559  0.509
+CO  networks, past images hidden                               0.677      -      -  0.601      -      -
+CO  networks, picture of another date                          0.422      -      -  0.531      -      -
+CO  networks, only the blue bands of another date              0.542      -      -  0.607      -      -
+CO  networks, pictures of ANOTHER PLACE                       -0.419      -      - -0.308      -      -
+CO  MODEL 1 networks, UNSEEN COUNTRIES                         0.616  0.567  0.551  0.524  0.494  0.426
+CO  unseen countries, past images hidden                       0.591      -      -  0.486      -      -
+CO  unseen countries, picture of another date                  0.359      -      -  0.429      -      -
+CO  unseen countries, only the blue bands of another date      0.469      -      -  0.495      -      -
+CO  unseen countries, pictures of ANOTHER PLACE               -0.368      -      - -0.247      -      -
+
+=== MODEL 1: India ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 1 (networks + simple model)                          0.385  0.442  0.437  0.434  0.418  0.414
+NO2 MODEL 1, networks alone                                    0.338  0.374  0.368  0.373  0.367  0.373
+NO2 simple model alone                                         0.355  0.404  0.393  0.388  0.356  0.330
+NO2 small networks alone                                       0.317  0.345  0.338  0.347  0.339  0.339
+NO2 small networks without sun numbers                         0.311  0.345  0.340  0.352  0.346  0.336
+NO2 networks, land branch only (no blue)                       0.292  0.335  0.329  0.333  0.334  0.341
+NO2 networks, past images hidden                               0.322      -      -  0.344      -      -
+NO2 networks, picture of another date                          0.275      -      -  0.342      -      -
+NO2 networks, only the blue bands of another date              0.323      -      -  0.370      -      -
+NO2 networks, pictures of ANOTHER PLACE                       -0.974      -      - -1.116      -      -
+NO2 MODEL 1 networks, UNSEEN COUNTRIES                         0.167  0.107  0.101  0.103  0.085  0.072
+NO2 unseen countries, past images hidden                       0.209      -      -  0.146      -      -
+NO2 unseen countries, picture of another date                  0.096      -      -  0.071      -      -
+NO2 unseen countries, only the blue bands of another date      0.153      -      -  0.097      -      -
+NO2 unseen countries, pictures of ANOTHER PLACE               -0.614      -      - -0.738      -      -
+SO2 MODEL 1 (networks + simple model)                          0.137  0.150  0.162  0.174  0.213  0.229
+SO2 MODEL 1, networks alone                                    0.094  0.104  0.118  0.139  0.193  0.196
+SO2 simple model alone                                         0.091  0.102  0.107  0.118  0.150  0.192
+SO2 small networks alone                                       0.059  0.066  0.077  0.101  0.160  0.159
+SO2 small networks without sun numbers                         0.053  0.060  0.076  0.094  0.143  0.117
+SO2 networks, land branch only (no blue)                       0.066  0.076  0.088  0.110  0.165  0.171
+SO2 networks, past images hidden                               0.056      -      -  0.098      -      -
+SO2 networks, picture of another date                          0.069      -      -  0.116      -      -
+SO2 networks, only the blue bands of another date              0.092      -      -  0.138      -      -
+SO2 networks, pictures of ANOTHER PLACE                       -0.169      -      - -0.156      -      -
+SO2 MODEL 1 networks, UNSEEN COUNTRIES                        -0.229 -0.241 -0.253 -0.219 -0.162 -0.098
+SO2 unseen countries, past images hidden                      -0.235      -      - -0.221      -      -
+SO2 unseen countries, picture of another date                 -0.230      -      - -0.224      -      -
+SO2 unseen countries, only the blue bands of another date     -0.227      -      - -0.216      -      -
+SO2 unseen countries, pictures of ANOTHER PLACE               -0.174      -      - -0.161      -      -
+CO  MODEL 1 (networks + simple model)                          0.646  0.562  0.548  0.538  0.579  0.612
+CO  MODEL 1, networks alone                                    0.597  0.501  0.485  0.469  0.514  0.560
+CO  simple model alone                                         0.569  0.495  0.490  0.488  0.543  0.592
+CO  small networks alone                                       0.598  0.501  0.482  0.464  0.510  0.554
+CO  small networks without sun numbers                         0.546  0.458  0.437  0.411  0.435  0.436
+CO  networks, land branch only (no blue)                       0.432  0.423  0.415  0.409  0.473  0.525
+CO  networks, past images hidden                               0.565      -      -  0.440      -      -
+CO  networks, picture of another date                          0.222      -      -  0.421      -      -
+CO  networks, only the blue bands of another date              0.364      -      -  0.457      -      -
+CO  networks, pictures of ANOTHER PLACE                       -1.186      -      - -1.047      -      -
+CO  MODEL 1 networks, UNSEEN COUNTRIES                         0.527  0.381  0.339  0.338  0.416  0.501
+CO  unseen countries, past images hidden                       0.486      -      -  0.324      -      -
+CO  unseen countries, picture of another date                  0.086      -      -  0.315      -      -
+CO  unseen countries, only the blue bands of another date      0.318      -      -  0.346      -      -
+CO  unseen countries, pictures of ANOTHER PLACE               -1.172      -      - -0.883      -      -
+
+=== MODEL 1: Tamil Nadu ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 1 (networks + simple model)                          0.198  0.124  0.141  0.098  0.081  0.073
+NO2 MODEL 1, networks alone                                    0.162  0.041  0.069  0.057  0.056  0.027
+NO2 simple model alone                                         0.090 -0.075 -0.045 -0.132 -0.187 -0.206
+NO2 small networks alone                                       0.173  0.061  0.085  0.074  0.064 -0.013
+NO2 small networks without sun numbers                         0.150  0.065  0.076  0.061  0.050 -0.022
+NO2 networks, land branch only (no blue)                       0.075 -0.035 -0.006 -0.018 -0.000 -0.002
+NO2 networks, past images hidden                               0.103      -      - -0.051      -      -
+NO2 networks, picture of another date                          0.040      -      - -0.020      -      -
+NO2 networks, only the blue bands of another date              0.128      -      -  0.061      -      -
+NO2 networks, pictures of ANOTHER PLACE                       -1.267      -      - -1.836      -      -
+NO2 MODEL 1 networks, UNSEEN COUNTRIES                        -0.192 -0.579 -0.572 -0.529 -0.460 -0.257
+NO2 unseen countries, past images hidden                      -0.078      -      - -0.403      -      -
+NO2 unseen countries, picture of another date                 -0.309      -      - -0.606      -      -
+NO2 unseen countries, only the blue bands of another date     -0.217      -      - -0.523      -      -
+NO2 unseen countries, pictures of ANOTHER PLACE               -0.834      -      - -1.244      -      -
+SO2 MODEL 1 (networks + simple model)                          0.020  0.025  0.034  0.036  0.053  0.058
+SO2 MODEL 1, networks alone                                   -0.134 -0.148 -0.162 -0.128 -0.109 -0.076
+SO2 simple model alone                                         0.000 -0.000  0.000  0.003  0.024  0.042
+SO2 small networks alone                                      -0.133 -0.149 -0.165 -0.132 -0.118 -0.079
+SO2 small networks without sun numbers                        -0.077 -0.086 -0.105 -0.120 -0.120 -0.128
+SO2 networks, land branch only (no blue)                      -0.171 -0.182 -0.207 -0.163 -0.143 -0.109
+SO2 networks, past images hidden                              -0.178      -      - -0.182      -      -
+SO2 networks, picture of another date                         -0.169      -      - -0.151      -      -
+SO2 networks, only the blue bands of another date             -0.135      -      - -0.124      -      -
+SO2 networks, pictures of ANOTHER PLACE                       -0.147      -      - -0.169      -      -
+SO2 MODEL 1 networks, UNSEEN COUNTRIES                         0.016  0.017  0.022  0.020  0.032  0.020
+SO2 unseen countries, past images hidden                       0.008      -      -  0.011      -      -
+SO2 unseen countries, picture of another date                  0.008      -      -  0.002      -      -
+SO2 unseen countries, only the blue bands of another date      0.017      -      -  0.024      -      -
+SO2 unseen countries, pictures of ANOTHER PLACE               -0.121      -      - -0.138      -      -
+CO  MODEL 1 (networks + simple model)                          0.446  0.287  0.345  0.317  0.428  0.381
+CO  MODEL 1, networks alone                                    0.392  0.243  0.256  0.214  0.321  0.236
+CO  simple model alone                                         0.260  0.061  0.181  0.164  0.358  0.419
+CO  small networks alone                                       0.374  0.233  0.242  0.199  0.311  0.239
+CO  small networks without sun numbers                         0.339  0.197  0.232  0.195  0.220 -0.066
+CO  networks, land branch only (no blue)                       0.148  0.106  0.119  0.115  0.269  0.184
+CO  networks, past images hidden                               0.358      -      -  0.191      -      -
+CO  networks, picture of another date                         -0.138      -      -  0.069      -      -
+CO  networks, only the blue bands of another date              0.111      -      -  0.204      -      -
+CO  networks, pictures of ANOTHER PLACE                       -1.551      -      - -1.144      -      -
+CO  MODEL 1 networks, UNSEEN COUNTRIES                         0.305  0.107  0.117  0.106  0.284  0.249
+CO  unseen countries, past images hidden                       0.324      -      -  0.101      -      -
+CO  unseen countries, picture of another date                 -0.271      -      - -0.003      -      -
+CO  unseen countries, only the blue bands of another date      0.023      -      -  0.113      -      -
+CO  unseen countries, pictures of ANOTHER PLACE               -1.976      -      - -1.164      -      -
+
+=== MODEL 1: each place judged alone: median R2 | places above 0 | R2 of place averages ===
+NO2   5 d MODEL 1 (networks + simple model)                  -0.090 | 39% | 0.726
+NO2   5 d MODEL 1, networks alone                            -0.088 | 40% | 0.735
+NO2   5 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.260 | 31% | 0.582
+NO2  30 d MODEL 1 (networks + simple model)                  -0.101 | 39% | 0.728
+NO2  30 d MODEL 1, networks alone                            -0.084 | 37% | 0.740
+NO2  30 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.250 | 28% | 0.584
+NO2 120 d MODEL 1 (networks + simple model)                  -0.091 | 38% | 0.711
+NO2 120 d MODEL 1, networks alone                            -0.119 | 35% | 0.728
+NO2 120 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.245 | 26% | 0.564
+SO2   5 d MODEL 1 (networks + simple model)                  -0.000 | 50% | 0.350
+SO2   5 d MODEL 1, networks alone                            -0.008 | 46% | 0.319
+SO2   5 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.023 | 40% | 0.064
+SO2  30 d MODEL 1 (networks + simple model)                  -0.011 | 46% | 0.337
+SO2  30 d MODEL 1, networks alone                            -0.020 | 42% | 0.315
+SO2  30 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.035 | 38% | 0.072
+SO2 120 d MODEL 1 (networks + simple model)                  -0.007 | 46% | 0.339
+SO2 120 d MODEL 1, networks alone                            -0.026 | 43% | 0.296
+SO2 120 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.049 | 36% | 0.131
+CO    5 d MODEL 1 (networks + simple model)                  +0.151 | 69% | 0.893
+CO    5 d MODEL 1, networks alone                            +0.107 | 65% | 0.874
+CO    5 d MODEL 1 networks, UNSEEN COUNTRIES                 +0.029 | 53% | 0.743
+CO   30 d MODEL 1 (networks + simple model)                  +0.114 | 67% | 0.891
+CO   30 d MODEL 1, networks alone                            +0.081 | 64% | 0.874
+CO   30 d MODEL 1 networks, UNSEEN COUNTRIES                 +0.003 | 51% | 0.741
+CO  120 d MODEL 1 (networks + simple model)                  +0.115 | 67% | 0.825
+CO  120 d MODEL 1, networks alone                            +0.073 | 59% | 0.803
+CO  120 d MODEL 1 networks, UNSEEN COUNTRIES                 -0.015 | 49% | 0.579
+
+=== MODEL 1: MODEL 1 (networks + simple model)  MINUS  MODEL 1, networks alone, 95 % range ===
+NO2   5 d  0.544 against 0.547  -0.003 (-0.014 to +0.010)
+NO2  30 d  0.533 against 0.537  -0.004 (-0.015 to +0.009)
+NO2 120 d  0.503 against 0.506  -0.002 (-0.012 to +0.010)
+SO2   5 d  0.170 against 0.148  +0.022 (+0.008 to +0.035)
+SO2  30 d  0.179 against 0.161  +0.018 (+0.004 to +0.032)
+SO2 120 d  0.176 against 0.148  +0.028 (+0.020 to +0.038)
+CO    5 d  0.690 against 0.670  +0.019 (+0.011 to +0.030)
+CO   30 d  0.657 against 0.635  +0.023 (+0.013 to +0.033)
+CO  120 d  0.594 against 0.561  +0.033 (+0.021 to +0.047)
+
+=== MODEL 1: small networks alone  MINUS  small networks without sun numbers, 95 % range ===
+NO2   5 d  0.542 against 0.534  +0.008 (-0.000 to +0.015)
+NO2  30 d  0.533 against 0.519  +0.014 (+0.005 to +0.021)
+NO2 120 d  0.500 against 0.478  +0.022 (+0.012 to +0.032)
+SO2   5 d  0.145 against 0.126  +0.019 (+0.009 to +0.029)
+SO2  30 d  0.158 against 0.124  +0.034 (+0.023 to +0.044)
+SO2 120 d  0.146 against 0.083  +0.063 (+0.055 to +0.073)
+CO    5 d  0.668 against 0.640  +0.028 (+0.019 to +0.037)
+CO   30 d  0.631 against 0.600  +0.031 (+0.023 to +0.039)
+CO  120 d  0.553 against 0.492  +0.061 (+0.043 to +0.078)
+
+=== MODEL 1: MODEL 1 networks, UNSEEN COUNTRIES  MINUS  MODEL 1, networks alone, 95 % range ===
+NO2   5 d  0.428 against 0.547  -0.118 (-0.146 to -0.091)
+NO2  30 d  0.416 against 0.537  -0.122 (-0.150 to -0.095)
+NO2 120 d  0.388 against 0.506  -0.118 (-0.143 to -0.093)
+SO2   5 d  0.072 against 0.148  -0.076 (-0.113 to -0.044)
+SO2  30 d  0.078 against 0.161  -0.083 (-0.119 to -0.051)
+SO2 120 d  0.091 against 0.148  -0.057 (-0.075 to -0.039)
+CO    5 d  0.567 against 0.670  -0.103 (-0.132 to -0.079)
+CO   30 d  0.524 against 0.635  -0.110 (-0.141 to -0.085)
+CO  120 d  0.426 against 0.561  -0.135 (-0.172 to -0.105)
+
+=== MODEL 2: all never-seen places ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 2 (reads S5P), networks                                nan  0.778  0.750  0.722  0.675  0.634
+NO2 MODEL 1 (networks + simple model)                            nan  0.544  0.537  0.533  0.518  0.503
+NO2 MODEL 1, networks alone                                      nan  0.547  0.540  0.537  0.522  0.506
+NO2 no model: last 30 days of S5P carried forward                nan  0.771  0.726  0.666  0.548  0.410
+NO2 Model 2, S5P hidden                                          nan      -      -  0.528      -      -
+NO2 Model 2, past images hidden                                  nan      -      -  0.718      -      -
+NO2 Model 2, picture of another date                             nan      -      -  0.713      -      -
+NO2 Model 2, only the blue bands of another date                 nan      -      -  0.720      -      -
+NO2 Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.502      -      -
+SO2 MODEL 2 (reads S5P), networks                                nan  0.344  0.374  0.332  0.281  0.230
+SO2 MODEL 1 (networks + simple model)                            nan  0.164  0.184  0.179  0.175  0.176
+SO2 MODEL 1, networks alone                                      nan  0.143  0.164  0.161  0.154  0.148
+SO2 no model: last 30 days of S5P carried forward                nan -0.065 -0.135 -0.312 -0.541 -0.771
+SO2 Model 2, S5P hidden                                          nan      -      -  0.155      -      -
+SO2 Model 2, past images hidden                                  nan      -      -  0.330      -      -
+SO2 Model 2, picture of another date                             nan      -      -  0.321      -      -
+SO2 Model 2, only the blue bands of another date                 nan      -      -  0.329      -      -
+SO2 Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.254      -      -
+CO  MODEL 2 (reads S5P), networks                                nan  0.797  0.759  0.710  0.658  0.606
+CO  MODEL 1 (networks + simple model)                            nan  0.690  0.677  0.657  0.634  0.594
+CO  MODEL 1, networks alone                                      nan  0.670  0.656  0.635  0.607  0.561
+CO  no model: last 30 days of S5P carried forward                nan  0.756  0.682  0.551  0.311 -0.014
+CO  Model 2, S5P hidden                                          nan      -      -  0.618      -      -
+CO  Model 2, past images hidden                                  nan      -      -  0.700      -      -
+CO  Model 2, picture of another date                             nan      -      -  0.674      -      -
+CO  Model 2, only the blue bands of another date                 nan      -      -  0.702      -      -
+CO  Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.440      -      -
+
+=== MODEL 2: India ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 2 (reads S5P), networks                                nan  0.730  0.690  0.644  0.577  0.523
+NO2 MODEL 1 (networks + simple model)                            nan  0.442  0.437  0.434  0.418  0.414
+NO2 MODEL 1, networks alone                                      nan  0.374  0.368  0.373  0.367  0.373
+NO2 no model: last 30 days of S5P carried forward                nan  0.742  0.696  0.625  0.495  0.244
+NO2 Model 2, S5P hidden                                          nan      -      -  0.356      -      -
+NO2 Model 2, past images hidden                                  nan      -      -  0.641      -      -
+NO2 Model 2, picture of another date                             nan      -      -  0.639      -      -
+NO2 Model 2, only the blue bands of another date                 nan      -      -  0.644      -      -
+NO2 Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.280      -      -
+SO2 MODEL 2 (reads S5P), networks                                nan  0.503  0.549  0.502  0.461  0.379
+SO2 MODEL 1 (networks + simple model)                            nan  0.148  0.163  0.174  0.213  0.229
+SO2 MODEL 1, networks alone                                      nan  0.103  0.118  0.139  0.193  0.196
+SO2 no model: last 30 days of S5P carried forward                nan  0.391  0.401  0.274 -0.002 -0.833
+SO2 Model 2, S5P hidden                                          nan      -      -  0.165      -      -
+SO2 Model 2, past images hidden                                  nan      -      -  0.495      -      -
+SO2 Model 2, picture of another date                             nan      -      -  0.488      -      -
+SO2 Model 2, only the blue bands of another date                 nan      -      -  0.502      -      -
+SO2 Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.351      -      -
+CO  MODEL 2 (reads S5P), networks                                nan  0.680  0.635  0.575  0.574  0.593
+CO  MODEL 1 (networks + simple model)                            nan  0.562  0.548  0.538  0.579  0.612
+CO  MODEL 1, networks alone                                      nan  0.501  0.485  0.469  0.514  0.560
+CO  no model: last 30 days of S5P carried forward                nan  0.624  0.547  0.408  0.149 -0.392
+CO  Model 2, S5P hidden                                          nan      -      -  0.446      -      -
+CO  Model 2, past images hidden                                  nan      -      -  0.565      -      -
+CO  Model 2, picture of another date                             nan      -      -  0.557      -      -
+CO  Model 2, only the blue bands of another date                 nan      -      -  0.574      -      -
+CO  Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.209      -      -
+
+=== MODEL 2: Tamil Nadu ===
+R2, days ahead                                                     0      5     15     30     60    120
+NO2 MODEL 2 (reads S5P), networks                                nan  0.506  0.432  0.333  0.219  0.129
+NO2 MODEL 1 (networks + simple model)                            nan  0.124  0.141  0.098  0.081  0.073
+NO2 MODEL 1, networks alone                                      nan  0.041  0.069  0.057  0.056  0.027
+NO2 no model: last 30 days of S5P carried forward                nan  0.518  0.416  0.296  0.065 -0.327
+NO2 Model 2, S5P hidden                                          nan      -      -  0.031      -      -
+NO2 Model 2, past images hidden                                  nan      -      -  0.323      -      -
+NO2 Model 2, picture of another date                             nan      -      -  0.319      -      -
+NO2 Model 2, only the blue bands of another date                 nan      -      -  0.333      -      -
+NO2 Model 2, pictures of ANOTHER PLACE                           nan      -      - -0.151      -      -
+SO2 MODEL 2 (reads S5P), networks                                nan  0.219  0.273  0.220  0.106  0.005
+SO2 MODEL 1 (networks + simple model)                            nan  0.019  0.029  0.036  0.053  0.058
+SO2 MODEL 1, networks alone                                      nan -0.157 -0.169 -0.128 -0.109 -0.076
+SO2 no model: last 30 days of S5P carried forward                nan -0.138 -0.202 -0.338 -0.695 -1.045
+SO2 Model 2, S5P hidden                                          nan      -      - -0.081      -      -
+SO2 Model 2, past images hidden                                  nan      -      -  0.209      -      -
+SO2 Model 2, picture of another date                             nan      -      -  0.200      -      -
+SO2 Model 2, only the blue bands of another date                 nan      -      -  0.217      -      -
+SO2 Model 2, pictures of ANOTHER PLACE                           nan      -      -  0.171      -      -
+CO  MODEL 2 (reads S5P), networks                                nan  0.527  0.493  0.342  0.369  0.271
+CO  MODEL 1 (networks + simple model)                            nan  0.287  0.345  0.317  0.428  0.381
+CO  MODEL 1, networks alone                                      nan  0.243  0.256  0.214  0.321  0.236
+CO  no model: last 30 days of S5P carried forward                nan  0.458  0.397  0.166 -0.343 -1.746
+CO  Model 2, S5P hidden                                          nan      -      -  0.155      -      -
+CO  Model 2, past images hidden                                  nan      -      -  0.335      -      -
+CO  Model 2, picture of another date                             nan      -      -  0.304      -      -
+CO  Model 2, only the blue bands of another date                 nan      -      -  0.343      -      -
+CO  Model 2, pictures of ANOTHER PLACE                           nan      -      - -0.006      -      -
+
+=== MODEL 2: each place judged alone: median R2 | places above 0 | R2 of place averages ===
+NO2   5 d MODEL 2 (reads S5P), networks                      +0.301 | 88% | 0.972
+NO2   5 d MODEL 1 (networks + simple model)                  -0.090 | 39% | 0.726
+NO2   5 d no model: last 30 days of S5P carried forward      +0.263 | 86% | 0.996
+NO2  30 d MODEL 2 (reads S5P), networks                      +0.158 | 72% | 0.953
+NO2  30 d MODEL 1 (networks + simple model)                  -0.101 | 39% | 0.728
+NO2  30 d no model: last 30 days of S5P carried forward      +0.027 | 54% | 0.993
+NO2 120 d MODEL 2 (reads S5P), networks                      +0.014 | 52% | 0.908
+NO2 120 d MODEL 1 (networks + simple model)                  -0.091 | 38% | 0.711
+NO2 120 d no model: last 30 days of S5P carried forward      -0.397 | 12% | 0.921
+SO2   5 d MODEL 2 (reads S5P), networks                      +0.066 | 70% | 0.833
+SO2   5 d MODEL 1 (networks + simple model)                  -0.002 | 49% | 0.352
+SO2   5 d no model: last 30 days of S5P carried forward      -0.542 | 8% | 0.975
+SO2  30 d MODEL 2 (reads S5P), networks                      +0.034 | 57% | 0.773
+SO2  30 d MODEL 1 (networks + simple model)                  -0.011 | 46% | 0.337
+SO2  30 d no model: last 30 days of S5P carried forward      -0.887 | 3% | 0.951
+SO2 120 d MODEL 2 (reads S5P), networks                      -0.012 | 47% | 0.605
+SO2 120 d MODEL 1 (networks + simple model)                  -0.007 | 46% | 0.339
+SO2 120 d no model: last 30 days of S5P carried forward      -1.238 | 0% | 0.709
+CO    5 d MODEL 2 (reads S5P), networks                      +0.448 | 97% | 0.971
+CO    5 d MODEL 1 (networks + simple model)                  +0.151 | 69% | 0.893
+CO    5 d no model: last 30 days of S5P carried forward      +0.368 | 95% | 0.979
+CO   30 d MODEL 2 (reads S5P), networks                      +0.237 | 86% | 0.947
+CO   30 d MODEL 1 (networks + simple model)                  +0.114 | 67% | 0.891
+CO   30 d no model: last 30 days of S5P carried forward      -0.053 | 39% | 0.960
+CO  120 d MODEL 2 (reads S5P), networks                      +0.112 | 66% | 0.881
+CO  120 d MODEL 1 (networks + simple model)                  +0.115 | 67% | 0.825
+CO  120 d no model: last 30 days of S5P carried forward      -0.672 | 8% | 0.829
+
+=== MODEL 2: MODEL 2 (reads S5P), networks  MINUS  MODEL 1 (networks + simple model), 95 % range ===
+NO2   5 d  0.778 against 0.544  +0.234 (+0.200 to +0.275)
+NO2  30 d  0.722 against 0.533  +0.189 (+0.158 to +0.225)
+NO2 120 d  0.634 against 0.503  +0.130 (+0.103 to +0.159)
+SO2   5 d  0.344 against 0.164  +0.180 (+0.136 to +0.218)
+SO2  30 d  0.332 against 0.179  +0.154 (+0.108 to +0.194)
+SO2 120 d  0.230 against 0.176  +0.053 (+0.023 to +0.080)
+CO    5 d  0.797 against 0.690  +0.107 (+0.096 to +0.120)
+CO   30 d  0.710 against 0.657  +0.052 (+0.043 to +0.062)
+CO  120 d  0.606 against 0.594  +0.011 (+0.002 to +0.024)
+
+=== MODEL 2: MODEL 2 (reads S5P), networks  MINUS  no model: last 30 days of S5P carried forward, 95 % range ===
+NO2   5 d  0.779 against 0.771  +0.008 (+0.003 to +0.014)
+NO2  30 d  0.725 against 0.666  +0.059 (+0.045 to +0.076)
+NO2 120 d  0.642 against 0.410  +0.233 (+0.197 to +0.275)
+SO2   5 d  0.354 against -0.065  +0.419 (+0.365 to +0.487)
+SO2  30 d  0.351 against -0.312  +0.663 (+0.570 to +0.770)
+SO2 120 d  0.242 against -0.771  +1.014 (+0.931 to +1.112)
+CO    5 d  0.797 against 0.756  +0.041 (+0.033 to +0.050)
+CO   30 d  0.711 against 0.551  +0.160 (+0.137 to +0.183)
+CO  120 d  0.611 against -0.014  +0.625 (+0.545 to +0.720)
+SCORES DONE

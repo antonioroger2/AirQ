@@ -4,7 +4,7 @@ R² of 1 is perfect, 0 is no better than always answering the average. Scores ar
 
 ## Model 1, and whole unseen countries
 
-Model 1 reads Sentinel-2 (all bands, 30 m detail, the place's own past images), the date and the sun's position. **No S5P and no MODIS as input.** Trained on 2,016 places, tested on 499 places. "Mix" = half networks, half LightGBM. Full output: `results/score1.txt`, code: `model/score.py`.
+Model 1 reads Sentinel-2 (all bands, 30 m detail, the place's own past images), the date and the sun's position. **No S5P and no MODIS as input.** Trained on 2,016 places, tested on 499 places. "Mix" = half networks, half LightGBM. Full output: `results/scores.txt`, code: `model/score.py`.
 
 **R² over all test places, days ahead**
 
@@ -65,7 +65,7 @@ Model 1 reads Sentinel-2 (all bands, 30 m detail, the place's own past images), 
 
 ## Model 2: Sentinel-2 plus S5P up to today
 
-A **separate** model. Same networks and data as Model 1, plus today's S5P and the mean of the last 30 days. Answers start tomorrow. In training S5P was hidden in 15 % of the images. Networks only (10 networks averaged, no LightGBM half). Same 499 never-seen places. **It needs S5P at use time, so it is not the answer to the main goal; Model 1 is.** Full output: `results/score2.txt`.
+A **separate** model. Same networks and data as Model 1, plus today's S5P and the mean of the last 30 days. Answers start tomorrow. In training S5P was hidden in 15 % of the images. Networks only (10 networks averaged, no LightGBM half). Same 499 never-seen places. **It needs S5P at use time, so it is not the answer to the main goal; Model 1 is.** Full output: `results/scores.txt`.
 
 **R² over all test places, days ahead**
 

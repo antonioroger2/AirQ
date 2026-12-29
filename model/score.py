@@ -78,13 +78,13 @@ def networks(tag, row, cell, n_images, sizes=("base", "small")):
 
 
 def table(title, y, P, place, n):
-    print(f"\n=== {title} ===\n{'R2, days ahead':54s}" + "".join(f"{q:6d} " for q in LEADS))
+    print(f"\n=== {title} ===\n{'R2, days ahead':62s}" + "".join(f"{q:6d} " for q in LEADS))
     for g, gas in enumerate(GAS):
         for name, v in P.items():
             leads = range(6) if v.shape[1] == 6 else (0, 3)
             r = {q: r2(*sums(y[:, q, g], v[:, i, g], place, n)) for i, q in enumerate(leads)}
             print(
-                f"{gas:4s}{name:50s}" + "".join(f"{r[q]:6.3f} " if q in r else "     - " for q in range(6)), flush=True
+                f"{gas:4s}{name:58s}" + "".join(f"{r[q]:6.3f} " if q in r else "     - " for q in range(6)), flush=True
             )
 
 
@@ -99,7 +99,7 @@ def report(title, y, P, m, place, main, pairs):
         for q in (1, 3, 5):
             for a in main:
                 v = alone(y[:, q, g], P[a][:, q, g], place, n)
-                print(f"{gas:4s}{LEADS[q]:3d} d {a:50s} {v[0]:+.3f} | {v[1]:.0%} | {v[2]:.3f}", flush=True)
+                print(f"{gas:4s}{LEADS[q]:3d} d {a:58s} {v[0]:+.3f} | {v[1]:.0%} | {v[2]:.3f}", flush=True)
     for a, b in pairs:
         print(f"\n=== {title}: {a}  MINUS  {b}, 95 % range ===")
         for g, gas in enumerate(GAS):

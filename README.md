@@ -41,7 +41,7 @@ Read [RESULTS.md](RESULTS.md) before quoting these numbers: it has unseen countr
 | `model/score.py` | all final scores |
 | `collect/` | data collection, only needed to rebuild the data from nothing |
 | `places/` | the 499 test places with their groups, and the extra training places |
-| `results/` | full output of the final scoring (rows "before, with MODIS" are an earlier model, for comparison) |
+| `results/scores.txt` | full output of the final scoring |
 | `tests/` | run everything on a small made-up data set |
 
 ## Start here
@@ -58,7 +58,7 @@ python3 -m pytest -q
 python3 jobs.py list
 ```
 
-The data is about 25 GB, so everything real runs on Kaggle. The tests need no data and take about a minute.
+Training loads about 19 GB of data, so everything real runs on Kaggle. The tests need no data and take about a minute.
 
 ## Reproduce the models
 
@@ -87,6 +87,8 @@ The data is about 25 GB, so everything real runs on Kaggle. The tests need no da
 An interrupted GPU job saves after every pass. On its Kaggle page, add its own output as an input and run it again to continue.
 
 **Only want to score or use the trained networks?** Ask for access to the jobs `airq-worldnet-final-model1`, `-countries`, `-model2`, `-simple` and `-s5-inputs`, then set `export AIRQ_MODEL_OWNER=antonioroger2` and start `final-score`. Files named `world_m1_*_all.pt` and `world_m2_*_all.pt` are the networks trained on all 2,016 places: use these for new places. They have no test score of their own.
+
+The code in this branch was run on the real data on 29 December 2026: the prepared files and every score came out the same as in the original project. The GPU training itself was compared on made-up data, where it gives identical numbers; it was not repeated on the real data. GPU training is not exactly repeatable, so a new run will differ slightly.
 
 ## Rebuild the data from nothing
 
